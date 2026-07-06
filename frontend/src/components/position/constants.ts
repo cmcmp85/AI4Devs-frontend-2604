@@ -1,0 +1,1 @@
+export const KANBAN_TOAST_AUTOHIDE_MS = 5000;
